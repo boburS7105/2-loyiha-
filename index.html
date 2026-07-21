@@ -1,0 +1,573 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gastro Shop</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+    crossorigin="anonymous"></script>
+</head>
+<body>
+
+  <section class="hero-section">
+    <div class="hero-blob"></div>
+    <div class="hero-decor1"></div>
+    <div class="hero-decor2"></div>
+    <header class="topbar">
+      <div class="brand">
+        <img style="width: 300px; height: 100px;" src="images/2.png" alt="">
+      </div>
+      <nav class="mainnav">
+          <a href="nav1.html">Бизнес-ланчи</a>
+          <a href="index.html" class="active">Gastro Shop</a>
+          <a href="nav3.html">О нас</a>
+          <a href="nav4.html">Блог</a>
+      </nav>
+      <div class="head-right">
+        <div class="langs"><span class="active">RU</span><span>UA</span><span>EN</span></div>
+        <div class="phone"><img style="width: 20px;" src="phone.png" alt="">+38 (068) 949-49-19</div>
+      </div>
+    </header>
+
+    <div class="hero-rail">
+      <div class="rail-ic" title="Калории">Ккал</div>
+      <div class="rail-ic" title="Мясо"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8">
+          <path d="M8 14c-3 0-5-2-5-5a4 4 0 0 1 6-3.5A5 5 0 0 1 18 8c2 .5 3 2 3 4 0 3-2 6-6 6-2 0-3-1-4-2l-4 4" />
+        </svg></div>
+      <div class="rail-ic" title="Овощи"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8">
+          <path d="M12 8c4 0 6 3 5 8-4 2-9 2-11-2-1.5-3 0-6 3-6 1 0 2 0 3 0Z" />
+          <path d="M12 8V3M9 5l2 2M15 5l-2 2" />
+        </svg></div>
+      <div class="rail-ic" title="Напитки"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8">
+          <path d="M9 2h6l1 3-2 2v13a2 2 0 0 1-2 2h0a2 2 0 0 1-2-2V7L8 5l1-3Z" />
+        </svg></div>
+      <div class="rail-ic" title="Блюда"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8">
+          <circle cx="12" cy="12" r="9" />
+          <circle cx="12" cy="12" r="3.4" />
+        </svg></div>
+      <div class="rail-ic" title="Порций">5</div>
+    </div>
+
+    <div class="hero-body">
+      <div class="hero-slide active" data-slide="0">
+        <div class="hero-copy">
+          <div class="eyebrow">Gastro Shop</div>
+          <h1>Detox программа —<br><span>вкусное очищение</span><br>организма</h1>
+          <p>8 бутылочек натуральных смузи и фрешей. Собраны из свежих овощей и фруктов и приготовлены в ночь перед
+            доставкой.</p>
+          <div class="hero-actions">
+            <a class="btn-primary" href="#order">Заказать</a>
+            <div class="price-note">
+              <div class="label">Пробный день всего:</div>
+              <div class="price">427 грн</div>
+            </div>
+          </div>
+        </div>
+        <div class="hero-photo">
+          <div class="disc"><img src="images/1.png" alt="Detox смузи GastroChef"></div>
+          <div class="badge">
+            <div class="badge-avatar">💬</div>Консультация и −30% в чате
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-slide" data-slide="1">
+        <div class="hero-copy">
+          <h1>Сервис правильного<br>питания.<br><span>Худей быстро!</span></h1>
+          <div class="hero-actions">
+            <a class="btn-primary" href="#order">Заказать</a>
+            <div class="price-note">
+              <div class="label">Пробный день</div>
+              <div class="price">−30%</div>
+            </div>
+          </div>
+        </div>
+        <div class="hero-photo">
+          <div class="disc"><img src="16.png" alt="Готовые блюда GastroChef"></div>
+          <div class="badge">
+            <div class="badge-avatar">💬</div>Консультация и −30% в чате
+          </div>
+        </div>
+      </div>
+      <div class="hero-slide" data-slide="2">
+        <div class="hero-copy">
+          <div class="eyebrow">Доверьтесь профессионалам.</div>
+          <h1 style="font-size:34px;">Я Кобылинский Кирилл – основатель.</h1>
+          <p style="color:var(--green-dark);font-weight:700;">Мастер спорта Украины по тяжелой атлетике.<br>Высшее
+            образование института физкультуры (НУФВСУ).</p>
+          <div class="hero-actions">
+            <a class="btn-primary" href="#">Мой инстаграм</a>
+            <div class="price-note">
+              <div class="label">Всегда открыт</div>
+              <div class="price" style="font-size:16px;">для клиентов</div>
+            </div>
+          </div>
+        </div>
+        <div class="hero-photo">
+          <div class="disc"><img src="images/17.png" alt="Кобылинский Кирилл — основатель GastroChef"></div>
+          <div class="badge">
+            <div class="badge-avatar">💬</div>Консультация и −30% в чате
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-slide" data-slide="3">
+        <div class="hero-copy">
+          <h1>Kето питание —<br><span>вкусное и экстремальное</span><br>быстрое похудение</h1>
+          <p>4 приема пищи.</p>
+          <div class="hero-actions">
+            <a class="btn-primary" href="#order">Заказать</a>
+            <div class="price-note">
+              <div class="label">Пробный день</div>
+              <div class="price">от 490грн</div>
+            </div>
+          </div>
+        </div>
+        <div class="hero-photo">
+          <div class="disc"><img src="blog1.png" alt="Kето питание GastroChef"></div>
+          <div class="badge">
+            <div class="badge-avatar">💬</div>Консультация и −30% в чате
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-pagination">
+      <button class="arrow" id="heroPrev" aria-label="Предыдущий слайд">‹</button>
+      <div class="dots" id="heroDots">
+        <span class="on" data-i="0"></span>
+        <span data-i="1"></span>
+        <span data-i="2"></span>
+        <span data-i="3"></span>
+      </div>
+      <button class="arrow" id="heroNext" aria-label="Следующий слайд">›</button>
+    </div>
+  </section>
+
+  <section class="plans-section wrap" id="plans">
+    <div class="hero-icons">
+      <div class="ic">
+        <div class="glyph"><img style="margin-left: 50px; width: 50px;" src="natural-product.png" alt=""></div>
+        <div class="txt">Бережём природу.<br>Эко-тара и приборы.</div>
+      </div>
+      <div class="ic">
+        <div class="glyph"><img style="margin-left: 50px; width: 50px;" src="dish.png" alt=""></div>
+        <div class="txt">28 дней без повторения,<br>более 300 блюд.</div>
+      </div>
+      <div class="ic">
+        <div class="glyph"><img style="margin-left: 50px; width: 50px;" src="forbidden.png" alt=""></div>
+        <div class="txt">Бесплатно заменим<br>блюда и ингредиенты.</div>
+      </div>
+      <div class="ic">
+        <div class="glyph"><img style="margin-left: 50px; width: 50px;" src="moon.png" alt=""></div>
+        <div class="txt">Готовим ночью, упаковываем<br>и отправляем Вам.</div>
+      </div>
+      <div class="ic">
+        <div class="glyph"><img style="margin-left: 50px; width: 50px;" src="fast-delivery.png" alt=""></div>
+        <div class="txt">Ежедневное удобство и<br>бесплатная доставка с 6:00 до 10:00.</div>
+      </div>
+      <div class="ic">
+        <div class="glyph"><img style="margin-left: 50px; width: 50px;" src="clock.png" alt=""></div>
+        <div class="txt">Сохраняем Ваше время<br>и до 14 часов в неделю освобождаем от готовки.</div>
+      </div>
+    </div>
+    <div class="section-tag">Меню недели</div>
+    <div class="section-title">Программы здорового питания</div>
+
+    <div class="toggle-row">
+      <button class="on">Программмы питания</button>
+      <button>Специальные программы</button>
+    </div>
+
+
+    <div class="plan-tabs" id="planTabs">
+      <div class="tab" data-plan="express">
+        <div class="name">EXPRESS FIT</div>
+        <div class="kcal">800 ккал</div>
+      </div>
+      <div class="tab" data-plan="slim">
+        <div class="name">SLIM</div>
+        <div class="kcal">1000 ккал</div>
+      </div>
+      <div class="tab active" data-plan="fitness">
+        <div class="name">FITNESS</div>
+        <div class="kcal">1300 ккал</div>
+      </div>
+      <div class="tab" data-plan="balance">
+        <div class="name">BALANCE</div>
+        <div class="kcal">1600 ккал</div>
+      </div>
+      <div class="tab" data-plan="balance-plus">
+        <div class="name">BALANCE +</div>
+        <div class="kcal">1800 ккал</div>
+      </div>
+      <div class="tab" data-plan="strong">
+        <div class="name">STRONG</div>
+        <div class="kcal">2000 ккал</div>
+      </div>
+      <div class="tab" data-plan="maxi">
+        <div class="name">MAXI FIT</div>
+        <div class="kcal">2400 ккал</div>
+      </div>
+    </div>
+
+
+    <div class="plan-panel">
+      <div class="plan-card">
+        <div class="name" id="planName">FITNESS</div>
+        <div class="kcal" id="planKcal">1300 ккал</div>
+        <p id="planDesc">Программа здорового питания Express Fit. Идеально для: похудения в кратчайшие сроки, повышения энергии и сил,
+          снижения веса при сидячем образе жизни.</p>
+        <table>
+          <tr>
+            <td>Тестовый день</td>
+            <td class="old" id="priceTestOld">510 грн</td>
+            <td id="priceTest">357 грн</td>
+          </tr>
+          <tr>
+            <td>1 день</td>
+            <td></td>
+            <td id="price1">510 грн</td>
+          </tr>
+          <tr>
+            <td>от 7 дней</td>
+            <td class="old" id="price7Old">510 грн</td>
+            <td id="price7">490 грн</td>
+          </tr>
+          <tr>
+            <td>от 14 дней</td>
+            <td class="old" id="price14Old">510 грн</td>
+            <td id="price14">470 грн</td>
+          </tr>
+          <tr>
+            <td>от 30 дней</td>
+            <td class="old" id="price30Old">510 грн</td>
+            <td id="price30">445 грн</td>
+          </tr>
+          <tr>
+            <td>Завтрак и ужин</td>
+            <td>−15%</td>
+            <td id="priceBD">433 грн</td>
+          </tr>
+        </table>
+        <a class="cta" href="#order">Заказать</a>
+      </div>
+
+      <div class="menu-card">
+        <div class="day-tabs" id="dayTabs">
+          <span class="on" data-day="ПН">ПН</span><span data-day="ВТ">ВТ</span><span data-day="СР">СР</span><span data-day="ЧТ">ЧТ</span><span data-day="ПТ">ПТ</span><span data-day="СБ">СБ</span><span data-day="ВС">ВС</span>
+        </div>
+
+        <div class="meal-row" data-meal="breakfast">
+          <div class="when"><b>Завтрак</b><span class="meal-time">7:00 – 9:00</span></div>
+          <div class="what">— Фриттата с сыром и кабачками</div>
+          <div class="grams">170гр</div>
+        </div>
+        <div class="meal-row" data-meal="second">
+          <div class="when"><b>2-й завтрак</b><span class="meal-time">10:00 – 12:00</span></div>
+          <div class="what">— Фермерский йогурт<br>— Полезное печенье из сухофруктов и орехов</div>
+          <div class="grams">200гр<br>2 шт</div>
+        </div>
+        <div class="meal-row" data-meal="lunch">
+          <div class="when"><b>Обед</b><span class="meal-time">13:00 – 15:00</span></div>
+          <div class="what">— Люля-кебаб из индейки<br>— Летний салат с маслинами и сыром</div>
+          <div class="grams">100гр<br>100гр</div>
+        </div>
+        <div class="meal-row" data-meal="snack">
+          <div class="when"><b>Полдник</b><span class="meal-time">16:00 – 17:30</span></div>
+          <div class="what">— Творожное суфле с какао и вишей</div>
+          <div class="grams">100гр</div>
+        </div>
+        <div class="meal-row" data-meal="dinner">
+          <div class="when"><b>Ужин</b><span class="meal-time">19:00 – 20:00</span></div>
+          <div class="what">— Рыбный терем<br>— Овощи гриль</div>
+          <div class="grams">100гр<br>150гр</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="gallery-title">Фото блюд</div>
+    <div class="gallery">
+      <a href="#"><img src="images/3.png" alt="Блюда GastroChef"></a>
+      <a href="#"><img src="images/4.png" alt="Готовим блюдо"></a>
+      <a href="#"><img src="images/5.png" alt="Смузи и фреши"></a>
+      <a href="#"><img src="images/6.png" alt="Салат с лососем"></a>
+      <a href="#"><img src="images/7.png" alt="Куриное филе гриль"></a>
+      <a href="#"><img src="images/8.png" alt="Салат с фетой"></a>
+    </div>
+  </section>
+
+  <section class="order-section wrap" id="order">
+    <div class="order-grid">
+      <div class="order-form">
+        <h2>Оформить заказ</h2>
+        <p class="sub">Обсудим все детали заказа по телефону или сами укажите все подробности онлайн.</p>
+
+        <div class="field">
+          <label>Имя</label>
+          <div class="input-wrap">
+            <input type="text" value="Иван">
+            <span class="dot ok"></span>
+          </div>
+        </div>
+        <div class="field">
+          <label style="color:#F06A6A">Номер телефона</label>
+          <div class="input-wrap">
+            <input type="text" value="097 214 063 2">
+            <span class="dot err"></span>
+          </div>
+        </div>
+
+        <div class="checks">
+          <label><input type="checkbox" checked> Тест-день! Получить скидку -30%?</label>
+          <label><input type="checkbox" checked> Согласен с <a href="#">условиями сотрудничества</a></label>
+        </div>
+
+        <div class="order-btns">
+          <button class="btn-outline">Заказ по телефону</button>
+          <span class="or-text">ИЛИ</span>
+          <button class="btn-solid">Онлайн заказ</button>
+        </div>
+      </div>
+
+      <div class="faq">
+        <h2>Часто задаваемые вопросы</h2>
+        <div id="faqList"></div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap foot-grid">
+      <div class="foot-links">
+        <h4>Меню</h4>
+        <a href="#plans">Программы питания</a>
+        <a href="#">О нас</a>
+        <a href="#">Бизнес-ланчи</a>
+        <a href="#">Gastro Shop</a>
+        <a href="#">Блог</a>
+      </div>
+
+      <div class="foot-brand">
+        <img src="images/2.png" alt="GastroChef">
+        <div class="slogan">сервис здорового питания</div>
+      </div>
+
+      <div class="foot-right">
+        <h4>Условия сотрудничества · FAQ</h4>
+        <div class="socials">
+          <a href="https://www.instagram.com/"><img src="images/9.png" alt="Instagram"></a>
+          <a href="https://www.Facebook.com/"><img src="images/12.png" alt="Facebook" style="background:none;padding:0;"></a>
+          <a href="https://www.Telegram.com/"><img src="images/10.png" alt="Telegram"></a>
+          <a href="https://www.Viber.com/"><img src="images/11.png" alt="Viber"></a>
+        </div>
+        <div class="foot-phone">+38 (068) 949-49-19</div>
+      </div>
+    </div>
+    <div class="copyright">© GastroChef — все права защищены</div>
+  </footer>
+
+  <script>
+  
+    const slides = document.querySelectorAll('.hero-slide');
+    const dots = document.querySelectorAll('#heroDots span');
+    let current = 0;
+    function goTo(i) {
+      current = (i + slides.length) % slides.length;
+      slides.forEach((s, idx) => s.classList.toggle('active', idx === current));
+      dots.forEach((d, idx) => d.classList.toggle('on', idx === current));
+    }
+    dots.forEach(d => d.addEventListener('click', () => goTo(parseInt(d.dataset.i))));
+    document.getElementById('heroPrev').addEventListener('click', () => goTo(current - 1));
+    document.getElementById('heroNext').addEventListener('click', () => goTo(current + 1));
+    setInterval(() => goTo(current + 1), 6000);
+
+    document.querySelectorAll('.toggle-row button').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.toggle-row button').forEach(b => b.classList.remove('on'));
+        btn.classList.add('on');
+      });
+    });
+
+
+    const plans = {
+      'express':      {name:'EXPRESS FIT', kcal:800,  desc:'Мягкий старт для тех, кто хочет облегчить рацион без резких ограничений. Подходит для разгрузочных дней и поддержания формы.'},
+      'slim':         {name:'SLIM', kcal:1000, desc:'Компактные порции для плавного снижения веса. Баланс белков и клетчатки без чувства голода.'},
+      'fitness':      {name:'FITNESS', kcal:1300, desc:'Программа здорового питания Express Fit. Идеально для: похудения в кратчайшие сроки, повышения энергии и сил, снижения веса при сидячем образе жизни.'},
+      'balance':      {name:'BALANCE', kcal:1600, desc:'Сбалансированный рацион для поддержания веса и стабильной энергии в течение всего дня.'},
+      'balance-plus': {name:'BALANCE +', kcal:1800, desc:'Расширенный баланс для активных людей: больше белка и сложных углеводов на тренировочные дни.'},
+      'strong':       {name:'STRONG', kcal:2000, desc:'Для набора мышечной массы и интенсивных тренировок. Увеличенные порции белка в каждом приёме пищи.'},
+      'maxi':         {name:'MAXI FIT', kcal:2400, desc:'Максимальная калорийность для спортсменов и людей с высокой физической нагрузкой.'}
+    };
+
+    const basePricing = {test:357, d1:510, d7:490, d14:470, d30:445, bd:433};
+    function pricingFor(kcal){
+      const ratio = Math.pow(kcal/1300, 0.72);
+      const round5 = n => Math.round(n/5)*5;
+      return {
+        test: round5(basePricing.test*ratio),
+        d1:   round5(basePricing.d1*ratio),
+        d7:   round5(basePricing.d7*ratio),
+        d14:  round5(basePricing.d14*ratio),
+        d30:  round5(basePricing.d30*ratio),
+        bd:   round5(basePricing.bd*ratio)
+      };
+    }
+
+    const week = {
+      ПН:{
+        breakfast:{time:'7:00 – 9:00', items:[{n:'Фриттата с сыром и кабачками', g:170}]},
+        second:{time:'10:00 – 12:00', items:[{n:'Фермерский йогурт', g:200},{n:'Полезное печенье из сухофруктов и орехов', count:2}]},
+        lunch:{time:'13:00 – 15:00', items:[{n:'Люля-кебаб из индейки', g:100},{n:'Летний салат с маслинами и сыром', g:100}]},
+        snack:{time:'16:00 – 17:30', items:[{n:'Творожное суфле с какао и вишей', g:100}]},
+        dinner:{time:'19:00 – 20:00', items:[{n:'Рыбный терем', g:100},{n:'Овощи гриль', g:150}]}
+      },
+      ВТ:{
+        breakfast:{time:'7:00 – 9:00', items:[{n:'Омлет с шпинатом и вяленым томатом', g:170}]},
+        second:{time:'10:00 – 12:00', items:[{n:'Гранола с ягодами', g:150},{n:'Ореховый батончик', count:1}]},
+        lunch:{time:'13:00 – 15:00', items:[{n:'Куриное филе на гриле', g:120},{n:'Киноа с овощами', g:130}]},
+        snack:{time:'16:00 – 17:30', items:[{n:'Смузи из шпината и яблока', g:200}]},
+        dinner:{time:'19:00 – 20:00', items:[{n:'Тушёная треска в томатном соусе', g:110},{n:'Брокколи на пару', g:140}]}
+      },
+      СР:{
+        breakfast:{time:'7:00 – 9:00', items:[{n:'Сырники со сметаной', g:180}]},
+        second:{time:'10:00 – 12:00', items:[{n:'Творог с медом и грецким орехом', g:150}]},
+        lunch:{time:'13:00 – 15:00', items:[{n:'Плов с бурым рисом и курицей', g:220}]},
+        snack:{time:'16:00 – 17:30', items:[{n:'Яблочно-морковные маффины', count:2}]},
+        dinner:{time:'19:00 – 20:00', items:[{n:'Стейк из индейки', g:120},{n:'Салат из свежих овощей', g:130}]}
+      },
+      ЧТ:{
+        breakfast:{time:'7:00 – 9:00', items:[{n:'Овсяная каша с бананом и корицей', g:200}]},
+        second:{time:'10:00 – 12:00', items:[{n:'Питьевой йогурт натуральный', g:200}]},
+        lunch:{time:'13:00 – 15:00', items:[{n:'Паста из твёрдых сортов с индейкой', g:200}]},
+        snack:{time:'16:00 – 17:30', items:[{n:'Хумус с овощными палочками', g:150}]},
+        dinner:{time:'19:00 – 20:00', items:[{n:'Запечённый лосось', g:110},{n:'Спаржа на гриле', g:120}]}
+      },
+      ПТ:{
+        breakfast:{time:'7:00 – 9:00', items:[{n:'Тосты с авокадо и яйцом пашот', g:180}]},
+        second:{time:'10:00 – 12:00', items:[{n:'Фруктовый салат', g:180}]},
+        lunch:{time:'13:00 – 15:00', items:[{n:'Говядина тушёная с овощами', g:210}]},
+        snack:{time:'16:00 – 17:30', items:[{n:'Протеиновый батончик домашний', count:1}]},
+        dinner:{time:'19:00 – 20:00', items:[{n:'Крем-суп из тыквы', g:180},{n:'Куриная грудка гриль', g:100}]}
+      },
+      СБ:{
+        breakfast:{time:'8:00 – 10:00', items:[{n:'Блинчики с творожным кремом', g:180}]},
+        second:{time:'11:00 – 12:30', items:[{n:'Микс орехов и сухофруктов', g:60}]},
+        lunch:{time:'13:30 – 15:00', items:[{n:'Стейк из лосося', g:130},{n:'Овощи гриль', g:130}]},
+        snack:{time:'16:30 – 18:00', items:[{n:'Ягодный смузи-боул', g:200}]},
+        dinner:{time:'19:30 – 21:00', items:[{n:'Куриные котлеты на пару', g:120},{n:'Цветная капуста запечённая', g:140}]}
+      },
+      ВС:{
+        breakfast:{time:'8:30 – 10:30', items:[{n:'Шакшука с фетой', g:190}]},
+        second:{time:'11:30 – 13:00', items:[{n:'Творожный мусс с ягодами', g:150}]},
+        lunch:{time:'14:00 – 15:30', items:[{n:'Индейка запечённая с травами', g:130},{n:'Салат капрезе', g:120}]},
+        snack:{time:'16:30 – 18:00', items:[{n:'Ассорти из сезонных фруктов', g:180}]},
+        dinner:{time:'19:00 – 20:30', items:[{n:'Тёплый салат с креветками', g:170}]}
+      }
+    };
+
+    let activePlan = 'fitness';
+    let activeDay = 'ПН';
+
+    function scaleGrams(g, kcal){
+      return Math.round((g*(kcal/1300))/5)*5;
+    }
+
+    function renderPlanCard(){
+      const p = plans[activePlan];
+      const pr = pricingFor(p.kcal);
+      document.getElementById('planName').textContent = p.name;
+      document.getElementById('planKcal').textContent = p.kcal + ' ккал';
+      document.getElementById('planDesc').textContent = p.desc;
+
+      document.getElementById('priceTestOld').textContent = pr.d1 + ' грн';
+      document.getElementById('priceTest').textContent = pr.test + ' грн';
+      document.getElementById('price1').textContent = pr.d1 + ' грн';
+      document.getElementById('price7Old').textContent = pr.d1 + ' грн';
+      document.getElementById('price7').textContent = pr.d7 + ' грн';
+      document.getElementById('price14Old').textContent = pr.d1 + ' грн';
+      document.getElementById('price14').textContent = pr.d14 + ' грн';
+      document.getElementById('price30Old').textContent = pr.d1 + ' грн';
+      document.getElementById('price30').textContent = pr.d30 + ' грн';
+      document.getElementById('priceBD').textContent = pr.bd + ' грн';
+    }
+
+    function renderMeals(){
+      const kcal = plans[activePlan].kcal;
+      const day = week[activeDay];
+      document.querySelectorAll('.meal-row').forEach(row => {
+        const key = row.dataset.meal;
+        const meal = day[key];
+        row.querySelector('.meal-time').textContent = meal.time;
+        row.querySelector('.what').innerHTML = meal.items.map(it => '— ' + it.n).join('<br>');
+        row.querySelector('.grams').innerHTML = meal.items.map(it => it.count ? (it.count + ' шт') : (scaleGrams(it.g, kcal) + 'гр')).join('<br>');
+      });
+    }
+
+    function renderAll(){
+      renderPlanCard();
+      renderMeals();
+    }
+
+    document.querySelectorAll('.plan-tabs .tab').forEach(tab => {
+      tab.addEventListener('click', () => {
+        document.querySelectorAll('.plan-tabs .tab').forEach(t => t.classList.remove('active'));
+        tab.classList.add('active');
+        activePlan = tab.dataset.plan;
+        renderAll();
+      });
+    });
+
+    document.querySelectorAll('.day-tabs span').forEach(d => {
+      d.addEventListener('click', () => {
+        document.querySelectorAll('.day-tabs span').forEach(x => x.classList.remove('on'));
+        d.classList.add('on');
+        activeDay = d.dataset.day;
+        renderAll();
+      });
+    });
+
+    renderAll();
+
+    const faqData = [
+      ["Как осуществляется доставка правильного питания?", "Курьер привозит заказ ежедневно в выбранный временной интервал с 6:00 до 10:00, в удобной эко-таре."],
+      ["Можно ли менять время доставки/место?", "Да, вы можете изменить адрес или время доставки, предупредив нас заранее через личный кабинет или по телефону."],
+      ["Как и в чем приезжает еда?", "Еда приезжает в герметичных эко-контейнерах, промаркированных по приёмам пищи и дням недели."],
+      ["Когда Вы готовите?", "Все блюда готовятся ночью, перед утренней доставкой, из свежих продуктов."],
+      ["Какие продукты Вы используете?", "Только свежие фермерские и проверенные продукты без консервантов."],
+      ["Я буду есть одно и то же?", "Нет, меню не повторяется 28 дней подряд — более 300 уникальных блюд."],
+      ["У меня аллергия и непереносимость определенных продуктов", "Мы бесплатно заменим любые ингредиенты или блюда по вашему запросу."],
+      ["В какой очередности все есть?", "Рекомендованный порядок: завтрак, второй завтрак, обед, полдник, ужин — по указанному в меню времени."],
+      ["Можно ли замораживать программу?", "Да, программу можно поставить на паузу на нужное количество дней."]
+    ];
+    const faqList = document.getElementById('faqList');
+    faqData.forEach((item, i) => {
+      const q = document.createElement('div');
+      q.className = 'faq-item' + (i === 0 ? ' open' : '');
+      q.innerHTML = `<span class="q">${item[0]}</span><span class="chev">›</span>`;
+      const a = document.createElement('div');
+      a.className = 'faq-answer';
+      a.textContent = item[1];
+      if (i === 0) { a.style.maxHeight = '200px'; a.style.padding = '14px 20px 4px'; }
+      q.addEventListener('click', () => {
+        const isOpen = q.classList.contains('open');
+        document.querySelectorAll('.faq-item').forEach(f => f.classList.remove('open'));
+        document.querySelectorAll('.faq-answer').forEach(f => { f.style.maxHeight = '0'; f.style.padding = '0 20px'; });
+        if (!isOpen) {
+          q.classList.add('open');
+          a.style.maxHeight = '200px';
+          a.style.padding = '14px 20px 4px';
+        }
+      });
+      faqList.appendChild(q);
+      faqList.appendChild(a);
+    });
+  </script>
+
+</body>
+
+</html>
